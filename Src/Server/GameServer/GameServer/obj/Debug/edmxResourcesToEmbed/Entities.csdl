@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ExtremeWorldModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="TUser">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Username" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Password" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="RegisterDate" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Player" Relationship="ExtremeWorldModel.UserPlayer" FromRole="User" ToRole="Player" />
+  </EntityType>
+  <EntityContainer Name="ExtremeWorldEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Users" EntityType="ExtremeWorldModel.TUser" />
+    <EntitySet Name="Players" EntityType="ExtremeWorldModel.TPlayer" />
+    <AssociationSet Name="UserPlayer" Association="ExtremeWorldModel.UserPlayer">
+      <End Role="User" EntitySet="Users" />
+      <End Role="Player" EntitySet="Players" />
+    </AssociationSet>
+    <EntitySet Name="Characters" EntityType="ExtremeWorldModel.TCharacter" />
+    <AssociationSet Name="PlayerCharacter" Association="ExtremeWorldModel.PlayerCharacter">
+      <End Role="Player" EntitySet="Players" />
+      <End Role="Character" EntitySet="Characters" />
+    </AssociationSet>
+    <EntitySet Name="CharacterBags" EntityType="ExtremeWorldModel.CharacterBag" />
+    <EntitySet Name="CharacterFriends" EntityType="ExtremeWorldModel.CharacterFriend" />
+    <EntitySet Name="CharacterItems" EntityType="ExtremeWorldModel.CharacterItem" />
+    <EntitySet Name="CharacterQuests" EntityType="ExtremeWorldModel.CharacterQuest" />
+    <EntitySet Name="GuildApplies" EntityType="ExtremeWorldModel.GuildApply" />
+    <EntitySet Name="GuildMembers" EntityType="ExtremeWorldModel.GuildMember" />
+    <EntitySet Name="Guilds" EntityType="ExtremeWorldModel.Guild" />
+    <AssociationSet Name="FK_TCharacterTCharacterBag" Association="ExtremeWorldModel.FK_TCharacterTCharacterBag">
+      <End Role="CharacterBag" EntitySet="CharacterBags" />
+      <End Role="TCharacter" EntitySet="Characters" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TCharacterTCharacterFriend" Association="ExtremeWorldModel.FK_TCharacterTCharacterFriend">
+      <End Role="TCharacter" EntitySet="Characters" />
+      <End Role="CharacterFriend" EntitySet="CharacterFriends" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TCharacterTCharacterItem" Association="ExtremeWorldModel.FK_TCharacterTCharacterItem">
+      <End Role="TCharacter" EntitySet="Characters" />
+      <End Role="CharacterItem" EntitySet="CharacterItems" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TCharacterTCharacterQuest" Association="ExtremeWorldModel.FK_TCharacterTCharacterQuest">
+      <End Role="TCharacter" EntitySet="Characters" />
+      <End Role="CharacterQuest" EntitySet="CharacterQuests" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TGuildTGuildApply" Association="ExtremeWorldModel.FK_TGuildTGuildApply">
+      <End Role="Guild" EntitySet="Guilds" />
+      <End Role="GuildApply" EntitySet="GuildApplies" />
+    </AssociationSet>
+    <AssociationSet Name="FK_TGuildTGuildMember" Association="ExtremeWorldModel.FK_TGuildTGuildMember">
+      <End Role="Guild" EntitySet="Guilds" />
+      <End Role="GuildMember" EntitySet="GuildMembers" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="TPlayer">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <NavigationProperty Name="Characters" Relationship="ExtremeWorldModel.PlayerCharacter" FromRole="Player" ToRole="Character" />
+  </EntityType>
+  <Association Name="UserPlayer">
+    <End Type="ExtremeWorldModel.TUser" Role="User" Multiplicity="0..1" />
+    <End Type="ExtremeWorldModel.TPlayer" Role="Player" Multiplicity="1" />
+  </Association>
+  <EntityType Name="TCharacter">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <NavigationProperty Name="Player" Relationship="ExtremeWorldModel.PlayerCharacter" FromRole="Character" ToRole="Player" />
+    <Property Name="TID" Type="Int32" Nullable="false" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="Max" Unicode="true" FixedLength="false" />
+    <Property Name="Class" Type="Int32" Nullable="false" />
+    <Property Name="MapID" Type="Int32" Nullable="false" DefaultValue="1" />
+    <Property Name="MapPosX" Type="Int32" Nullable="false" />
+    <Property Name="MapPosY" Type="Int32" Nullable="false" />
+    <Property Name="MapPosZ" Type="Int32" Nullable="false" />
+    <Property Name="Level" Type="Int32" Nullable="false" />
+    <Property Name="Gold" Type="Int64" Nullable="false" />
+    <Property Name="Equips" Type="Binary" Nullable="false" MaxLength="28" FixedLength="true" />
+    <Property Name="Exp" Type="Int64" Nullable="false" />
+    <Property Name="GuildID" Type="Int32" Nullable="false" />
+    <Property Name="Hp" Type="Int32" Nullable="false" />
+    <Property Name="Mp" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="CharacterBag" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterBag" FromRole="TCharacter" ToRole="CharacterBag" />
+    <NavigationProperty Name="CharacterFriends" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterFriend" FromRole="TCharacter" ToRole="CharacterFriend" />
+    <NavigationProperty Name="CharacterItems" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterItem" FromRole="TCharacter" ToRole="CharacterItem" />
+    <NavigationProperty Name="CharacterQuests" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterQuest" FromRole="TCharacter" ToRole="CharacterQuest" />
+  </EntityType>
+  <Association Name="PlayerCharacter">
+    <End Type="ExtremeWorldModel.TPlayer" Role="Player" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.TCharacter" Role="Character" Multiplicity="*" />
+  </Association>
+  <EntityType Name="CharacterBag">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Items" Type="Binary" Nullable="false" MaxLength="Max" FixedLength="false" />
+    <Property Name="Unlocked" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Characters" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterBag" FromRole="CharacterBag" ToRole="TCharacter" />
+  </EntityType>
+  <EntityType Name="CharacterFriend">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FriendID" Type="Int32" Nullable="false" />
+    <Property Name="FriendName" Type="String" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Class" Type="Int32" Nullable="false" />
+    <Property Name="Level" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Character" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterFriend" FromRole="CharacterFriend" ToRole="TCharacter" />
+  </EntityType>
+  <EntityType Name="CharacterItem">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ItemID" Type="Int32" Nullable="false" />
+    <Property Name="ItemCount" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Character" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterItem" FromRole="CharacterItem" ToRole="TCharacter" />
+  </EntityType>
+  <EntityType Name="CharacterQuest">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Status" Type="Int32" Nullable="false" />
+    <Property Name="QuestID" Type="Int32" Nullable="false" />
+    <Property Name="Target1" Type="Int32" Nullable="false" />
+    <Property Name="Target2" Type="Int32" Nullable="false" />
+    <Property Name="Target3" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Character" Relationship="ExtremeWorldModel.FK_TCharacterTCharacterQuest" FromRole="CharacterQuest" ToRole="TCharacter" />
+  </EntityType>
+  <EntityType Name="GuildApply">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CharacterID" Type="Int32" Nullable="false" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Class" Type="Int32" Nullable="false" />
+    <Property Name="Level" Type="Int32" Nullable="false" />
+    <Property Name="Result" Type="Int32" Nullable="false" />
+    <Property Name="ApplyTime" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Guild" Relationship="ExtremeWorldModel.FK_TGuildTGuildApply" FromRole="GuildApply" ToRole="Guild" />
+  </EntityType>
+  <EntityType Name="GuildMember">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CharacterID" Type="Int32" Nullable="false" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Class" Type="Int32" Nullable="false" />
+    <Property Name="Level" Type="Int32" Nullable="false" />
+    <Property Name="Position" Type="Int32" Nullable="false" />
+    <Property Name="JoinTime" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="LastTime" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="Guild" Relationship="ExtremeWorldModel.FK_TGuildTGuildMember" FromRole="GuildMember" ToRole="Guild" />
+  </EntityType>
+  <EntityType Name="Guild">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="LeaderID" Type="Int32" Nullable="false" />
+    <Property Name="LeaderName" Type="String" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Notice" Type="String" Nullable="false" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="CreateTime" Type="DateTime" Nullable="false" Precision="3" />
+    <NavigationProperty Name="GuildApplies" Relationship="ExtremeWorldModel.FK_TGuildTGuildApply" FromRole="Guild" ToRole="GuildApply" />
+    <NavigationProperty Name="GuildMembers" Relationship="ExtremeWorldModel.FK_TGuildTGuildMember" FromRole="Guild" ToRole="GuildMember" />
+  </EntityType>
+  <Association Name="FK_TCharacterTCharacterBag">
+    <End Type="ExtremeWorldModel.CharacterBag" Role="CharacterBag" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.TCharacter" Role="TCharacter" Multiplicity="*" />
+  </Association>
+  <Association Name="FK_TCharacterTCharacterFriend">
+    <End Type="ExtremeWorldModel.TCharacter" Role="TCharacter" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.CharacterFriend" Role="CharacterFriend" Multiplicity="*" />
+  </Association>
+  <Association Name="FK_TCharacterTCharacterItem">
+    <End Type="ExtremeWorldModel.TCharacter" Role="TCharacter" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.CharacterItem" Role="CharacterItem" Multiplicity="*" />
+  </Association>
+  <Association Name="FK_TCharacterTCharacterQuest">
+    <End Type="ExtremeWorldModel.TCharacter" Role="TCharacter" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.CharacterQuest" Role="CharacterQuest" Multiplicity="*" />
+  </Association>
+  <Association Name="FK_TGuildTGuildApply">
+    <End Type="ExtremeWorldModel.Guild" Role="Guild" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.GuildApply" Role="GuildApply" Multiplicity="*" />
+  </Association>
+  <Association Name="FK_TGuildTGuildMember">
+    <End Type="ExtremeWorldModel.Guild" Role="Guild" Multiplicity="1" />
+    <End Type="ExtremeWorldModel.GuildMember" Role="GuildMember" Multiplicity="*" />
+  </Association>
+</Schema>

@@ -1,0 +1,380 @@
+
+2026-12-02 09:34:14,874 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 09:34:18,460 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 09:34:18,547 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,587 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,589 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,589 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,589 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,589 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,589 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,588 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 09:34:18,703 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 09:35:22,012 [4] [WARN ] [GameServer] ：Client[127.0.0.1:52203]] Connected
+2026-12-02 09:35:22,146 [4] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 09:35:22,753 [7] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 09:35:37,811 [4] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 09:35:39,466 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 09:35:58,040 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 09:37:05,736 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 11:55:01,072 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 11:55:01,780 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 11:55:01,818 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,819 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,819 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,819 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,819 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,819 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,819 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,820 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 11:55:01,894 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 11:55:34,046 [3] [WARN ] [GameServer] ：Client[127.0.0.1:61253]] Connected
+2026-12-02 11:55:34,073 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 11:55:34,205 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 11:55:41,820 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:09:28,570 [16] [WARN ] [GameServer] ：Client[127.0.0.1:55634]] Connected
+2026-12-02 12:09:28,614 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:09:28,617 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:09:30,294 [27] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:10:42,250 [27] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:11:00,810 [31] [WARN ] [GameServer] ：Client[127.0.0.1:64645]] Connected
+2026-12-02 12:11:00,855 [31] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:11:00,859 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:11:01,849 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:11:26,670 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 12:11:34,773 [20] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 12:11:39,612 [21] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:21:49,625 [21] [WARN ] [GameServer] ：Client[127.0.0.1:50607]] Connected
+2026-12-02 12:21:49,677 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:21:49,679 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:21:52,597 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:21:54,111 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:21:57,553 [53] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:22:41,869 [53] [WARN ] [GameServer] ：Client[127.0.0.1:49345]] Connected
+2026-12-02 12:22:41,916 [53] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:22:41,917 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:22:43,910 [56] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:24:24,604 [56] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:25:53,520 [60] [WARN ] [GameServer] ：Client[127.0.0.1:55825]] Connected
+2026-12-02 12:25:53,561 [60] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:25:53,562 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:25:57,232 [64] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:25:59,381 [64] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:26:00,810 [64] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:26:16,375 [64] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:44:20,321 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 12:44:21,058 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 12:44:21,095 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,095 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,097 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,097 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,097 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,097 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,097 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,104 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 12:44:21,170 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 12:44:58,554 [3] [WARN ] [GameServer] ：Client[127.0.0.1:59462]] Connected
+2026-12-02 12:44:58,592 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:44:58,734 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:45:03,428 [9] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:45:03,431 [6] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:1
+2026-12-02 12:45:31,504 [9] [WARN ] [GameServer] ：Client[] DataReceived Len:26
+2026-12-02 12:45:31,508 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:太白金星 characterClass:CharacterClass
+2026-12-02 12:48:52,031 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 12:48:52,032 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:太白 characterClass:CharacterClass
+2026-12-02 12:51:04,894 [17] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 12:51:17,265 [23] [WARN ] [GameServer] ：Client[127.0.0.1:50565]] Connected
+2026-12-02 12:51:17,311 [23] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 12:51:17,311 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 12:51:18,689 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:51:18,690 [6] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:2
+2026-12-02 12:51:19,344 [23] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 12:51:19,345 [5] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:3
+2026-12-02 12:52:22,203 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 12:52:22,205 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:123456 characterClass:CharacterClass
+2026-12-02 12:55:15,536 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 12:55:15,537 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:123456 characterClass:CharacterClass
+2026-12-02 13:08:06,764 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 13:08:06,984 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 13:08:07,074 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,076 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,076 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,076 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,076 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,077 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,077 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,089 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 13:08:07,104 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 13:08:41,052 [3] [WARN ] [GameServer] ：Client[127.0.0.1:59138]] Connected
+2026-12-02 13:08:41,094 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 13:08:41,225 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 13:08:45,936 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 13:08:45,940 [5] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:4
+2026-12-02 13:08:51,046 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 13:08:51,048 [7] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:5
+2026-12-02 13:08:52,941 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 13:08:52,941 [5] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:4
+2026-12-02 13:08:57,018 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 13:08:57,019 [5] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:5
+2026-12-02 13:09:07,073 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:20
+2026-12-02 13:09:07,076 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:123455 characterClass:CharacterClass
+2026-12-02 13:09:11,537 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 13:09:11,538 [7] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:6
+2026-12-02 13:09:21,456 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 13:09:21,456 [5] [INFO ] [GameServer] ：OnCharacterEnterRequest: characterId:6
+2026-12-02 14:06:13,801 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 14:06:15,105 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 14:06:15,170 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,170 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,171 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,171 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,195 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,195 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,195 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,195 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:06:15,225 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 14:06:37,732 [3] [WARN ] [GameServer] ：Client[127.0.0.1:57343]] Connected
+2026-12-02 14:06:37,790 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:06:37,955 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:06:52,021 [8] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:06:52,025 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:1
+2026-12-02 14:06:52,424 [5] [ERROR] [GameServer] ：Message handler exception:System.Data.Entity.Core.UpdateException: 更新条目时出错。有关详细信息，请参阅内部异常。 ---> System.Data.SqlClient.SqlException: DELETE 语句与 REFERENCE 约束"FK_TCharacterTCharacterQuest"冲突。该冲突发生于数据库"ExtremeWorld"，表"dbo.CharacterQuests", column 'CharacterID'。
+语句已终止。
+   在 System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   在 System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   在 System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   在 System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   在 System.Data.Entity.Infrastructure.Interception.InternalDispatcher`1.Dispatch[TTarget,TInterceptionContext,TResult](TTarget target, Func`3 operation, TInterceptionContext interceptionContext, Action`3 executing, Action`3 executed)
+   在 System.Data.Entity.Infrastructure.Interception.DbCommandDispatcher.NonQuery(DbCommand command, DbCommandInterceptionContext interceptionContext)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.DynamicUpdateCommand.Execute(Dictionary`2 identifierValues, List`1 generatedValues)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   在 System.Data.Entity.Core.Objects.ObjectContext.ExecuteInTransaction[T](Func`1 func, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction, Boolean releaseConnectionOnSuccess)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesToStore(SaveOptions options, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction)
+   在 System.Data.Entity.SqlServer.DefaultSqlExecutionStrategy.Execute[TResult](Func`1 operation)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesInternal(SaveOptions options, Boolean executeInExistingTransaction)
+   在 System.Data.Entity.Internal.InternalContext.SaveChanges(), 在保存不公开其关系的外键属性的实体时出错。EntityEntries 属性将返回 null，因为单个实体无法标识为异常的源。通过在实体类型中公开外键属性，可以更加轻松地在保存时处理异常。有关详细信息，请参阅 InnerException。, EntityFramework,    在 System.Data.Entity.Internal.InternalContext.SaveChanges()
+   在 GameServer.Services.CharacterService.OnCharacterCreateRequest(NetConnection`1 sender, CharacterCreateRequest message) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Server\GameServer\GameServer\Services\CharacterService.cs:行号 65
+   在 Network.MessageDistributer`1.RaiseEvent[Tm](T sender, Tm msg) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Lib\Common\Network\MessageDistributer.cs:行号 105
+2026-12-02 14:09:03,291 [8] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 14:09:52,390 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 14:09:52,716 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 14:09:52,738 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,741 [18] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,744 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,747 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,748 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,754 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,755 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,756 [15] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:09:52,838 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 14:09:56,250 [3] [WARN ] [GameServer] ：Client[127.0.0.1:64812]] Connected
+2026-12-02 14:09:56,308 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:09:56,458 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:10:06,450 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:10:06,456 [6] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:4
+2026-12-02 14:10:11,629 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:10:11,630 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:6
+2026-12-02 14:11:28,831 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:11:28,832 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:4
+2026-12-02 14:11:35,191 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 14:11:47,216 [16] [WARN ] [GameServer] ：Client[127.0.0.1:51352]] Connected
+2026-12-02 14:11:47,275 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:11:47,275 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 132
+2026-12-02 14:11:54,109 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:11:54,110 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:13:46,269 [16] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 14:14:22,920 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 14:14:23,241 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 14:14:23,261 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,261 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,265 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,299 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,300 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,301 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,301 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,301 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:14:23,354 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 14:14:46,973 [3] [WARN ] [GameServer] ：Client[127.0.0.1:52776]] Connected
+2026-12-02 14:14:47,015 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:14:47,210 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:14:57,148 [10] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:14:57,154 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:5
+2026-12-02 14:16:58,024 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:16:58,024 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:1
+2026-12-02 14:16:58,196 [5] [ERROR] [GameServer] ：Message handler exception:System.Data.Entity.Core.UpdateException: 更新条目时出错。有关详细信息，请参阅内部异常。 ---> System.Data.SqlClient.SqlException: DELETE 语句与 REFERENCE 约束"FK_TCharacterTCharacterQuest"冲突。该冲突发生于数据库"ExtremeWorld"，表"dbo.CharacterQuests", column 'CharacterID'。
+语句已终止。
+   在 System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   在 System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   在 System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   在 System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   在 System.Data.Entity.Infrastructure.Interception.InternalDispatcher`1.Dispatch[TTarget,TInterceptionContext,TResult](TTarget target, Func`3 operation, TInterceptionContext interceptionContext, Action`3 executing, Action`3 executed)
+   在 System.Data.Entity.Infrastructure.Interception.DbCommandDispatcher.NonQuery(DbCommand command, DbCommandInterceptionContext interceptionContext)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.DynamicUpdateCommand.Execute(Dictionary`2 identifierValues, List`1 generatedValues)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   在 System.Data.Entity.Core.Objects.ObjectContext.ExecuteInTransaction[T](Func`1 func, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction, Boolean releaseConnectionOnSuccess)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesToStore(SaveOptions options, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction)
+   在 System.Data.Entity.SqlServer.DefaultSqlExecutionStrategy.Execute[TResult](Func`1 operation)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesInternal(SaveOptions options, Boolean executeInExistingTransaction)
+   在 System.Data.Entity.Internal.InternalContext.SaveChanges(), 在保存不公开其关系的外键属性的实体时出错。EntityEntries 属性将返回 null，因为单个实体无法标识为异常的源。通过在实体类型中公开外键属性，可以更加轻松地在保存时处理异常。有关详细信息，请参阅 InnerException。, EntityFramework,    在 System.Data.Entity.Internal.InternalContext.SaveChanges()
+   在 GameServer.Services.CharacterService.OnCharacterCreateRequest(NetConnection`1 sender, CharacterCreateRequest message) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Server\GameServer\GameServer\Services\CharacterService.cs:行号 65
+   在 Network.MessageDistributer`1.RaiseEvent[Tm](T sender, Tm msg) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Lib\Common\Network\MessageDistributer.cs:行号 105
+2026-12-02 14:17:13,381 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:17:13,382 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:2
+2026-12-02 14:17:13,425 [5] [ERROR] [GameServer] ：Message handler exception:System.Data.Entity.Core.UpdateException: 更新条目时出错。有关详细信息，请参阅内部异常。 ---> System.Data.SqlClient.SqlException: DELETE 语句与 REFERENCE 约束"FK_TCharacterTCharacterQuest"冲突。该冲突发生于数据库"ExtremeWorld"，表"dbo.CharacterQuests", column 'CharacterID'。
+语句已终止。
+   在 System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   在 System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   在 System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   在 System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   在 System.Data.Entity.Infrastructure.Interception.InternalDispatcher`1.Dispatch[TTarget,TInterceptionContext,TResult](TTarget target, Func`3 operation, TInterceptionContext interceptionContext, Action`3 executing, Action`3 executed)
+   在 System.Data.Entity.Infrastructure.Interception.DbCommandDispatcher.NonQuery(DbCommand command, DbCommandInterceptionContext interceptionContext)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.DynamicUpdateCommand.Execute(Dictionary`2 identifierValues, List`1 generatedValues)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   在 System.Data.Entity.Core.Objects.ObjectContext.ExecuteInTransaction[T](Func`1 func, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction, Boolean releaseConnectionOnSuccess)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesToStore(SaveOptions options, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction)
+   在 System.Data.Entity.SqlServer.DefaultSqlExecutionStrategy.Execute[TResult](Func`1 operation)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesInternal(SaveOptions options, Boolean executeInExistingTransaction)
+   在 System.Data.Entity.Internal.InternalContext.SaveChanges(), 在保存不公开其关系的外键属性的实体时出错。EntityEntries 属性将返回 null，因为单个实体无法标识为异常的源。通过在实体类型中公开外键属性，可以更加轻松地在保存时处理异常。有关详细信息，请参阅 InnerException。, EntityFramework,    在 System.Data.Entity.Internal.InternalContext.SaveChanges()
+   在 GameServer.Services.CharacterService.OnCharacterCreateRequest(NetConnection`1 sender, CharacterCreateRequest message) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Server\GameServer\GameServer\Services\CharacterService.cs:行号 65
+   在 Network.MessageDistributer`1.RaiseEvent[Tm](T sender, Tm msg) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Lib\Common\Network\MessageDistributer.cs:行号 105
+2026-12-02 14:17:27,436 [14] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 14:17:44,168 [14] [WARN ] [GameServer] ：Client[127.0.0.1:58857]] Connected
+2026-12-02 14:17:44,227 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:17:44,228 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:18:05,420 [14] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2026-12-02 14:18:05,422 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:123455 characterClass:CharacterClass
+2026-12-02 14:18:05,597 [5] [ERROR] [GameServer] ：Message handler exception:System.Data.Entity.Core.UpdateException: 更新条目时出错。有关详细信息，请参阅内部异常。 ---> System.Data.SqlClient.SqlException: DELETE 语句与 REFERENCE 约束"FK_TCharacterTCharacterQuest"冲突。该冲突发生于数据库"ExtremeWorld"，表"dbo.CharacterQuests", column 'CharacterID'。
+语句已终止。
+   在 System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   在 System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   在 System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   在 System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   在 System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   在 System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   在 System.Data.Entity.Infrastructure.Interception.InternalDispatcher`1.Dispatch[TTarget,TInterceptionContext,TResult](TTarget target, Func`3 operation, TInterceptionContext interceptionContext, Action`3 executing, Action`3 executed)
+   在 System.Data.Entity.Infrastructure.Interception.DbCommandDispatcher.NonQuery(DbCommand command, DbCommandInterceptionContext interceptionContext)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.DynamicUpdateCommand.Execute(Dictionary`2 identifierValues, List`1 generatedValues)
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 System.Data.Entity.Core.Mapping.Update.Internal.UpdateTranslator.Update()
+   在 System.Data.Entity.Core.Objects.ObjectContext.ExecuteInTransaction[T](Func`1 func, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction, Boolean releaseConnectionOnSuccess)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesToStore(SaveOptions options, IDbExecutionStrategy executionStrategy, Boolean startLocalTransaction)
+   在 System.Data.Entity.SqlServer.DefaultSqlExecutionStrategy.Execute[TResult](Func`1 operation)
+   在 System.Data.Entity.Core.Objects.ObjectContext.SaveChangesInternal(SaveOptions options, Boolean executeInExistingTransaction)
+   在 System.Data.Entity.Internal.InternalContext.SaveChanges(), 在保存不公开其关系的外键属性的实体时出错。EntityEntries 属性将返回 null，因为单个实体无法标识为异常的源。通过在实体类型中公开外键属性，可以更加轻松地在保存时处理异常。有关详细信息，请参阅 InnerException。, EntityFramework,    在 System.Data.Entity.Internal.InternalContext.SaveChanges()
+   在 GameServer.Services.CharacterService.OnCharacterCreateRequest(NetConnection`1 sender, CharacterCreateRequest message) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Server\GameServer\GameServer\Services\CharacterService.cs:行号 43
+   在 Network.MessageDistributer`1.RaiseEvent[Tm](T sender, Tm msg) 位置 D:\UnityProjects\MMORPG\resume_mmo\Src\Lib\Common\Network\MessageDistributer.cs:行号 105
+2026-12-02 14:24:07,716 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 14:24:07,874 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 14:24:07,923 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,923 [18] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,923 [13] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,923 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,924 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,924 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,926 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,926 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:24:07,984 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 14:24:08,175 [3] [WARN ] [GameServer] ：Client[127.0.0.1:52351]] Connected
+2026-12-02 14:24:09,579 [3] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 14:24:19,505 [3] [WARN ] [GameServer] ：Client[127.0.0.1:53092]] Connected
+2026-12-02 14:24:19,554 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:24:19,690 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:24:36,821 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:23
+2026-12-02 14:24:36,825 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:1234556 characterClass:CharacterClass
+2026-12-02 14:24:43,743 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:24
+2026-12-02 14:24:43,743 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:12433454 characterClass:CharacterClass
+2026-12-02 14:24:47,978 [15] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:24:47,979 [7] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:3
+2026-12-02 14:24:55,339 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:24:55,339 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:8
+2026-12-02 14:24:57,359 [15] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 14:27:48,170 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 14:27:48,305 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 14:27:48,312 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,312 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,340 [6] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,340 [11] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,340 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,340 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,341 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,340 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:27:48,417 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 14:28:02,960 [3] [WARN ] [GameServer] ：Client[127.0.0.1:61947]] Connected
+2026-12-02 14:28:03,013 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:28:03,131 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:28:08,887 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:28:08,891 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:7
+2026-12-02 14:28:13,403 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:28:13,405 [6] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:7
+2026-12-02 14:28:17,057 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:28:17,057 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:2
+2026-12-02 14:28:57,267 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:28:57,267 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:2
+2026-12-02 14:47:11,650 [1] [INFO ] [GameServer] ：Game Server Init
+2026-12-02 14:47:12,050 [1] [WARN ] [GameServer] ：Starting Listener...
+2026-12-02 14:47:12,122 [5] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,122 [8] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,123 [15] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,122 [9] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,123 [14] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,127 [7] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,128 [10] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,129 [12] [WARN ] [GameServer] ：MessageDistribute thread start
+2026-12-02 14:47:12,163 [1] [WARN ] [GameServer] ：NetService Started
+2026-12-02 14:47:28,822 [3] [WARN ] [GameServer] ：Client[127.0.0.1:54311]] Connected
+2026-12-02 14:47:28,862 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 14:47:29,029 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 14:47:42,816 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2026-12-02 14:47:42,823 [7] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:124234 characterClass:CharacterClass
+2026-12-02 14:47:47,274 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:47:47,275 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:9
+2026-12-02 14:49:11,808 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:49:11,808 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:9
+2026-12-02 14:49:20,169 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2026-12-02 14:49:20,170 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:124234 characterClass:CharacterClass
+2026-12-02 14:49:23,485 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:49:23,486 [7] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:10
+2026-12-02 14:49:28,502 [22] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:49:28,502 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:10
+2026-12-02 14:50:06,919 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2026-12-02 14:50:06,919 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:124234 characterClass:CharacterClass
+2026-12-02 14:50:18,046 [20] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:50:18,047 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:11
+2026-12-02 14:51:58,666 [16] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:51:58,667 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:11
+2026-12-02 14:52:32,776 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2026-12-02 14:52:32,776 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:124234 characterClass:CharacterClass
+2026-12-02 14:52:38,511 [17] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:52:38,513 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:12
+2026-12-02 14:57:59,776 [21] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 14:57:59,777 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:12
+2026-12-02 14:58:01,840 [21] [WARN ] [GameServer] ：Client[] Disconnected
+2026-12-02 15:07:23,937 [36] [WARN ] [GameServer] ：Client[127.0.0.1:56751]] Connected
+2026-12-02 15:07:23,982 [36] [WARN ] [GameServer] ：Client[] DataReceived Len:18
+2026-12-02 15:07:23,984 [5] [INFO ] [GameServer] ：OnUserLoginRequest: 123, 123
+2026-12-02 15:07:30,174 [36] [WARN ] [GameServer] ：Client[] DataReceived Len:22
+2026-12-02 15:07:30,175 [5] [INFO ] [GameServer] ：OnCharacterCreateRequest: characterName:123456 characterClass:CharacterClass
+2026-12-02 15:07:33,277 [3] [WARN ] [GameServer] ：Client[] DataReceived Len:12
+2026-12-02 15:07:33,280 [5] [INFO ] [GameServer] ：OnCharacterDeleteRequest: userId:1 characterId:13
+2026-12-02 15:07:50,222 [36] [WARN ] [GameServer] ：Client[] Disconnected

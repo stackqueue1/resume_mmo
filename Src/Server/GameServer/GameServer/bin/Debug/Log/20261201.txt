@@ -1,0 +1,52 @@
+
+2026-12-01 19:49:20,008 [1] [INFO ] [GameServer] £ºGame Server Init
+2026-12-01 19:49:21,384 [1] [WARN ] [GameServer] £ºStarting Listener...
+2026-12-01 19:49:21,408 [7] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,409 [16] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,409 [10] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,412 [9] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,441 [14] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,441 [15] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,441 [17] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,440 [8] [WARN ] [GameServer] £ºMessageDistribute thread start
+2026-12-01 19:49:21,513 [1] [WARN ] [GameServer] £ºNetService Started
+2026-12-01 19:49:35,843 [5] [WARN ] [GameServer] £ºClient[127.0.0.1:58074]] Connected
+2026-12-01 19:49:35,891 [5] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 19:49:36,042 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 19:49:53,338 [4] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-01 19:50:58,445 [18] [WARN ] [GameServer] £ºClient[127.0.0.1:49883]] Connected
+2026-12-01 19:50:58,499 [18] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 19:50:58,505 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 19:51:20,529 [18] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-01 20:01:15,880 [11] [WARN ] [GameServer] £ºClient[127.0.0.1:55164]] Connected
+2026-12-01 20:01:15,927 [11] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 20:01:15,928 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 20:02:40,090 [34] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-01 20:04:10,389 [30] [WARN ] [GameServer] £ºClient[127.0.0.1:49671]] Connected
+2026-12-01 20:04:10,441 [30] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 20:04:10,442 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 20:04:12,580 [26] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:04:14,137 [26] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:04:14,538 [26] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:04:16,287 [26] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:04:17,416 [26] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:10:01,146 [26] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-01 20:10:48,931 [36] [WARN ] [GameServer] £ºClient[127.0.0.1:53356]] Connected
+2026-12-01 20:10:48,998 [36] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 20:10:49,001 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 20:10:50,277 [36] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:10:57,419 [36] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:11:03,180 [36] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-01 20:13:23,915 [36] [WARN ] [GameServer] £ºClient[127.0.0.1:54773]] Connected
+2026-12-01 20:13:23,976 [36] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 20:13:23,976 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 20:13:25,115 [40] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:13:54,578 [40] [WARN ] [GameServer] £ºClient[] DataReceived Len:26
+2026-12-01 20:14:04,660 [44] [WARN ] [GameServer] £ºClient[] DataReceived Len:26
+2026-12-01 20:14:06,622 [44] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:14:10,033 [44] [WARN ] [GameServer] £ºClient[] Disconnected
+2026-12-01 20:14:23,981 [42] [WARN ] [GameServer] £ºClient[127.0.0.1:63655]] Connected
+2026-12-01 20:14:24,043 [42] [WARN ] [GameServer] £ºClient[] DataReceived Len:18
+2026-12-01 20:14:24,050 [7] [INFO ] [GameServer] £ºOnUserLoginRequest: 123, 123
+2026-12-01 20:14:25,259 [44] [WARN ] [GameServer] £ºClient[] DataReceived Len:12
+2026-12-01 20:14:26,778 [42] [WARN ] [GameServer] £ºClient[] Disconnected
